@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | SocialConnect</title>
+    <meta name="description" content="Secure login to your SocialConnect account">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#0095f6",
+                        secondary: "#385185",
+                        accent: "#00376b",
+                        light: "#fafafa",
+                        border: "#dbdbdb"
+                    },
+                    fontFamily: {
+                        'sans': ['-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+        .input-field:focus {
+            outline: none;
+            border-color: #a8a8a8;
+        }
+        .login-btn:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-gray-50 font-sans">
+    <main class="min-h-screen flex flex-col items-center justify-center px-4 py-8">
+        <div class="w-full max-w-sm">
+            <!-- Login Card -->
+            <div class="bg-white border border-gray-300 rounded-lg p-8 mb-4">
+                <!-- Logo/Brand -->
+                <div class="flex justify-center mb-8">
+                    <div class="text-3xl font-bold tracking-tight text-gray-900">SocialConnect</div>
+                </div>
+
+                <!-- Login Form -->
+                <form id="loginForm" class="space-y-4">
+                    <div>
+                        <input 
+                            type="text" 
+                            id="username" 
+                            name="username"
+                            placeholder="Phone number, username, or email"
+                            class="w-full px-3 py-2 text-sm bg-gray-50 border border-gray-300 rounded text-gray-900 input-field"
+                            required
+                            autocomplete="username"
+                        >
+                    </div>
+                    
+                    <div>
+                        <input 
+                            type="password" 
+                            id="password" 
+                            name="password"
+                            placeholder="Password"
+                            class="w-full px-3 py-2 text-sm bg-gray-50 border border-gray-300 rounded text-gray-900 input-field"
+                            required
+                            autocomplete="current-password"
+                        >
+                    </div>
+
+                    <div class="text-right text-xs">
+                        <a href="#" class="text-accent hover:text-gray-900" id="showPassword">Show</a>
+                    </div>
+
+                    <button 
+                        type="submit" 
+                        id="loginButton"
+                        class="w-full bg-primary hover:bg-blue-600 text-white font-semibold py-1.5 rounded text-sm login-btn transition-colors duration-200"
+                    >
+                        Log In
+                    </button>
+
+                    <div class="relative my-6">
+                        <div class="absolute inset-0 flex items-center">
+                            <div class="w-full border-t border-gray-300"></div>
+                        </div>
+                        <div class="relative flex justify-center text-sm">
+                            <span class="px-2 bg-white text-gray-500">OR</span>
+                        </div>
+                    </div>
+
+                    <!-- Social Login -->
+                    <div class="space-y-3">
+                        <a href="#" class="flex items-center justify-center text-secondary hover:text-gray-900">
+                            <i class="fab fa-facebook-square text-lg mr-2"></i>
+                            <span class="font-semibold text-sm">Log in with Facebook</span>
+                        </a>
+                        
+                        <div class="text-center">
+                            <a href="#" class="text-xs text-accent hover:text-gray-900">Forgot password?</a>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Sign Up Card -->
+            <div class="bg-white border border-gray-300 rounded-lg p-6 text-center">
+                <p class="text-sm text-gray-900">
+                    Don't have an account? 
+                    <a href="#" class="font-semibold text-primary hover:text-blue-600 ml-1">Sign up</a>
+                </p>
+            </div>
+
+            <!-- App Download Section -->
+            <div class="mt-6 text-center">
+                <p class="text-sm text-gray-900 mb-4">Get the app.</p>
+                <div class="flex justify-center space-x-2">
+                    <a href="#" class="inline-block">
+                        <img 
+                            src="https://picsum.photos/135/40?random=1" 
+                            alt="Download on the App Store" 
+                            class="h-10 rounded"
+                            loading="lazy"
+                        >
+                    </a>
+                    <a href="#" class="inline-block">
+                        <img 
+                            src="https://picsum.photos/135/40?random=2" 
+                            alt="Get it on Google Play" 
+                            class="h-10 rounded"
+                            loading="lazy"
+                        >
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Links -->
+        <footer class="mt-12 max-w-4xl mx-auto">
+            <div class="flex flex-wrap justify-center gap-4 text-xs text-gray-500 mb-8">
+                <a href="#" class="hover:text-gray-700">Meta</a>
+                <a href="#" class="hover:text-gray-700">About</a>
+                <a href="#" class="hover:text-gray-700">Blog</a>
+                <a href="#" class="hover:text-gray-700">Jobs</a>
+                <a href="#" class="hover:text-gray-700">Help</a>
+                <a href="#" class="hover:text-gray-700">API</a>
+                <a href="#" class="hover:text-gray-700">Privacy</a>
+                <a href="#" class="hover:text-gray-700">Terms</a>
+                <a href="#" class="hover:text-gray-700">Locations</a>
+                <a href="#" class="hover:text-gray-700">Instagram Lite</a>
+                <a href="#" class="hover:text-gray-700">Threads</a>
+                <a href="#" class="hover:text-gray-700">Contact Uploading & Non-Users</a>
+                <a href="#" class="hover:text-gray-700">Meta Verified</a>
+            </div>
+            
+            <div class="text-center text-xs text-gray-500">
+                <div class="flex flex-wrap justify-center gap-4 mb-4">
+                    <span>English (UK)</span>
+                    <span>© 2024 SocialConnect from Meta</span>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        // Define form data
+        const formData = {
+            "username": "",
+            "password": ""
+        };
+
+        // DOM Elements
+        const loginForm = document.getElementById('loginForm');
+        const usernameInput = document.getElementById('username');
+        const passwordInput = document.getElementById('password');
+        const loginButton = document.getElementById('loginButton');
+        const showPasswordLink = document.getElementById('showPassword');
+
+        // Form validation function
+        function validateForm() {
+            const username = usernameInput.value.trim();
+            const password = passwordInput.value.trim();
+            
+            const isValid = username.length > 0 && password.length >= 6;
+            loginButton.disabled = !isValid;
+            
+            return isValid;
+        }
+
+        // Toggle password visibility
+        let passwordVisible = false;
+        showPasswordLink.addEventListener('click', function(e) {
+            e.preventDefault();
+            passwordVisible = !passwordVisible;
+            
+            if (passwordVisible) {
+                passwordInput.type = 'text';
+                showPasswordLink.textContent = 'Hide';
+            } else {
+                passwordInput.type = 'password';
+                showPasswordLink.textContent = 'Show';
+            }
+        });
+
+        // Real-time form validation
+        usernameInput.addEventListener('input', validateForm);
+        passwordInput.addEventListener('input', validateForm);
+
+        // Form submission handler
+        loginForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            if (!validateForm()) {
+                return;
+            }
+
+            // Update button state
+            loginButton.disabled = true;
+            loginButton.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i> Logging in...';
+            
+            // Simulate API call
+            setTimeout(() => {
+                // In a real application, this would be an API call
+                const username = usernameInput.value.trim();
+                const password = passwordInput.value.trim();
+                
+                // Store form data
+                formData.username = username;
+                formData.password = password;
+                
+                console.log('Login attempt with:', { username: username });
+                
+                // Show success message (in real app, this would redirect)
+                alert('Login successful! Welcome to SocialConnect.');
+                
+                // Reset form
+                loginButton.disabled = false;
+                loginButton.textContent = 'Log In';
+                loginForm.reset();
+                validateForm();
+                
+                // In a real application, you would redirect here
+                // window.location.href = '/dashboard';
+                
+            }, 1500);
+        });
+
+        // Social login handlers
+        document.querySelector('a[href*="facebook"]').addEventListener('click', function(e) {
+            e.preventDefault();
+            alert('Facebook login would open in a new window for authentication.');
+        });
+
+        // Forgot password handler
+        document.querySelector('a[href*="password"]').addEventListener('click', function(e) {
+            e.preventDefault();
+            const email = prompt('Please enter your email address to reset your password:');
+            if (email) {
+                alert(`Password reset instructions have been sent to ${email}`);
+            }
+        });
+
+        // Sign up link handler
+        document.querySelector('a[href*="Sign up"]').addEventListener('click', function(e) {
+            e.preventDefault();
+            alert('Redirecting to sign up page...');
+            // In a real application: window.location.href = '/signup';
+        });
+
+        // App store links
+        document.querySelectorAll('a[href*="#"]').forEach(link => {
+            if (link.querySelector('img')) {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    alert('This would redirect to the appropriate app store.');
+                });
+            }
+        });
+
+        // Initialize form validation
+        validateForm();
+    </script>
+</body>
+</html>
